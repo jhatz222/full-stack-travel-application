@@ -1,5 +1,7 @@
 # Travlr — Full-Stack Travel Application
 
+[![API tests and Angular build](https://github.com/jhatz222/full-stack-travel-application/actions/workflows/tests.yml/badge.svg)](https://github.com/jhatz222/full-stack-travel-application/actions/workflows/tests.yml)
+
 Portfolio edition of James (JJ) Hatzibiros's full-stack development coursework (2025). The original project explored an Express/Handlebars public site, an Angular administration SPA, a MongoDB data model, REST endpoints, and JWT-based authentication. The December 2026 portfolio review substantially repairs and simplifies the incomplete application using AI-assisted refactoring; the original coursework remains separately preserved.
 
 ## Architecture
@@ -67,7 +69,7 @@ cd app_admin
 npm run build
 ```
 
-The **12 automated API unit tests passed locally** using Node's built-in test runner. They test validation, boundary inputs, duplicate and missing trip handling, and success/error status codes using mocked model calls. This does not verify a live MongoDB, deployed server, or full end-to-end browser workflows. The GitHub Actions workflow is configured to install dependencies, start a server-configuration smoke test, and build Angular; consult Actions for actual CI execution.
+**Verified:** All 12 API unit tests passed locally and in GitHub Actions. CI also installed both dependency sets, initialized the Express app, and completed the Angular production build ([CI run](https://github.com/jhatz222/full-stack-travel-application/actions/runs/52941653075)). They test validation, boundary inputs, duplicate and missing trip handling, and success/error status codes using mocked model calls. This does not verify a live MongoDB, deployed server, or full end-to-end browser workflows. The GitHub Actions workflow repeats these checks on pushes and pull requests.
 
 ## Portfolio review
 
