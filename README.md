@@ -73,6 +73,6 @@ npm run build
 
 ## Recent improvements
 
-The December 2026 update standardizes server imports and API routes, connects the Angular login form, simplifies the interface, removes bundled dependencies and template imagery, externalizes credentials, and provides fictional sample trips. The update also adds automated API tests and a repeatable Angular build. AI-assisted development tools were used during this revision; the original academic submission is preserved separately.
+The December 2026 update standardizes server imports and API routes, connects the Angular login form, simplifies the interface, removes bundled dependencies and template imagery, externalizes credentials, and provides fictional sample trips. The update also adds automated API tests and a repeatable Angular build.
 
 Legacy framework and dependency versions are retained for reproducibility. Further security and integration review is required before deploying outside a local demonstration environment.
