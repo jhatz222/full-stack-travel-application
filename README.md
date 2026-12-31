@@ -2,7 +2,7 @@
 
 [![API tests and Angular build](https://github.com/jhatz222/full-stack-travel-application/actions/workflows/tests.yml/badge.svg)](https://github.com/jhatz222/full-stack-travel-application/actions/workflows/tests.yml)
 
-Portfolio edition of James (JJ) Hatzibiros's full-stack development coursework (2025). The original project explored an Express/Handlebars public site, an Angular administration SPA, a MongoDB data model, REST endpoints, and JWT-based authentication. The December 2026 portfolio review substantially repairs and simplifies the incomplete application using AI-assisted refactoring; the original coursework remains separately preserved.
+A full-stack travel catalog and administration application originally developed as coursework in 2025. The project explores Express and Handlebars, an Angular administration interface, MongoDB, REST endpoints, and JWT-based authentication. This portfolio version includes revised API and application configuration, a simplified interface, and automated testing.
 
 ## Architecture
 
@@ -71,6 +71,8 @@ npm run build
 
 **Verified:** All 12 API unit tests passed locally and in GitHub Actions. CI also installed both dependency sets, initialized the Express app, and completed the Angular production build ([CI run](https://github.com/jhatz222/full-stack-travel-application/actions/runs/52941653075)). They test validation, boundary inputs, duplicate and missing trip handling, and success/error status codes using mocked model calls. This does not verify a live MongoDB, deployed server, or full end-to-end browser workflows. The GitHub Actions workflow repeats these checks on pushes and pull requests.
 
-## Portfolio review
+## Recent improvements
 
-The original repository had unresolved server imports, mismatched API paths, an incomplete login form, and bundled dependency folders. The review version removes generated dependencies and template images of uncertain redistribution rights, builds a simplified text-based interface, connects the Angular form and API routes consistently, moves credentials out of source, and supplies synthetic trip details based on the original sample catalog. Existing academic code and archives are backed up separately. Legacy framework/dependency versions are retained for reproducibility and need additional security and integration review before any public-facing deployment. This is not production software. The December 2026 additions do not represent work originally submitted for the course.
+The December 2026 update standardizes server imports and API routes, connects the Angular login form, simplifies the interface, removes bundled dependencies and template imagery, externalizes credentials, and provides fictional sample trips. The update also adds automated API tests and a repeatable Angular build. AI-assisted development tools were used during this revision; the original academic submission is preserved separately.
+
+Legacy framework and dependency versions are retained for reproducibility. Further security and integration review is required before deploying outside a local demonstration environment.
