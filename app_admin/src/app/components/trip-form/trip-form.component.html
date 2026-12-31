@@ -1,0 +1,18 @@
+<section class="panel">
+  <h1>{{ editing ? 'Edit trip' : 'Add trip' }}</h1>
+  <form [formGroup]="form" (ngSubmit)="save()">
+    <div class="form-grid">
+      <div><label for="code">Trip code</label><input id="code" formControlName="code"></div>
+      <div><label for="name">Name</label><input id="name" formControlName="name"></div>
+      <div><label for="resort">Resort</label><input id="resort" formControlName="resort"></div>
+      <div><label for="start">Start date</label><input id="start" type="date" formControlName="start"></div>
+      <div><label for="length">Nights</label><input id="length" type="number" min="1" step="1" formControlName="length"></div>
+      <div><label for="price">Price per person ($)</label><input id="price" type="number" min="0" step=".01" formControlName="perPerson"></div>
+    </div>
+    <label for="description">Description</label>
+    <textarea id="description" rows="4" formControlName="description"></textarea>
+    <p role="alert" class="error" *ngIf="error">{{error}}</p>
+    <p *ngIf="form.invalid && form.touched" class="error">Check all required fields and enter valid numbers.</p>
+    <div class="actions"><button type="submit" [disabled]="loading || form.invalid">{{loading ? 'Working…' : 'Save trip'}}</button><a routerLink="/">Cancel</a></div>
+  </form>
+</section>

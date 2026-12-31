@@ -1,0 +1,12 @@
+<section class="panel narrow">
+  <h1>Administrator login</h1>
+  <p>Use the local account created by the demo seed script.</p>
+  <form #loginForm="ngForm" (ngSubmit)="onLoginSubmit()">
+    <label for="email">Email</label>
+    <input id="email" type="email" [(ngModel)]="credentials.email" name="email" required email autocomplete="username">
+    <label for="password">Password</label>
+    <input id="password" type="password" [(ngModel)]="credentials.password" name="password" required autocomplete="current-password">
+    <p class="error" role="alert" *ngIf="error">{{error}}</p>
+    <button type="submit" [disabled]="loginForm.invalid || loading">{{loading ? 'Signing in…' : 'Log in'}}</button>
+  </form>
+</section>

@@ -1,0 +1,27 @@
+name: API tests and Angular build
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            app_admin/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - name: Smoke test server setup
+        run: node -e "process.env.JWT_SECRET='temporary-ci-test-secret-for-local-smoke-test'; require('./app').createApp()"
+      - run: npm ci
+        working-directory: app_admin
+      - run: npm run build
+        working-directory: app_admin

@@ -1,0 +1,5 @@
+[
+  {"code":"GALE","name":"Gale Reef","description":"A week-long reef exploration and coastal escape.","resort":"Emerald Bay","length":7,"perPerson":200,"start":"2027-06-01"},
+  {"code":"DAWSON","name":"Dawson's Reef","description":"A short seaside stay with snorkeling and time to relax.","resort":"Blue Lagoon","length":5,"perPerson":150,"start":"2027-07-15"},
+  {"code":"CLAIRE","name":"Claire's Reef","description":"An extended island getaway with scenic walks and reef visits.","resort":"Coral Sands","length":10,"perPerson":250,"start":"2027-08-10"}
+]

@@ -1,0 +1,14 @@
+<h1>Travel packages</h1>
+<div class="grid">
+{{#each trips}}
+  <article>
+    <p class="eyebrow">{{resort}}</p>
+    <h2>{{name}}</h2>
+    <p>{{description}}</p>
+    <p>{{length}} nights · Starts {{start}}</p>
+    <p class="price">${{perPerson}} per person</p>
+  </article>
+{{else}}
+  <p>No trips available. Run the demo seed to add sample records.</p>
+{{/each}}
+</div>

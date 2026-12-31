@@ -1,0 +1,20 @@
+<section class="heading">
+  <div><p class="eyebrow">Trip management</p><h1>Travel packages</h1><p>{{trips.length}} records</p></div>
+  <a class="button" *ngIf="auth.isLoggedIn()" routerLink="/add-trip">Add trip</a>
+  <a class="button" *ngIf="!auth.isLoggedIn()" routerLink="/login">Log in to manage</a>
+</section>
+<p *ngIf="loading">Loading trips…</p>
+<p *ngIf="error" role="alert" class="error">{{error}}</p>
+<p *ngIf="!loading && !error && trips.length === 0">No trips found.</p>
+<div class="trip-grid">
+  <article class="panel" *ngFor="let trip of trips">
+    <div class="eyebrow">{{trip.code}} · {{trip.resort}}</div>
+    <h2>{{trip.name}}</h2><p>{{trip.description}}</p>
+    <p>{{trip.length}} nights · {{trip.start}}</p>
+    <p class="price">{{trip.perPerson | currency:'USD'}} per person</p>
+    <div *ngIf="auth.isLoggedIn()" class="actions">
+      <a class="button secondary" [routerLink]="['/edit-trip', trip.code]">Edit</a>
+      <button class="danger" (click)="deleteTrip(trip)">Delete</button>
+    </div>
+  </article>
+</div>
